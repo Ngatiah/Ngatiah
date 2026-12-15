@@ -13,7 +13,7 @@
 
 <!-- Terminal-Style Bio Card -->
 ```yaml
-ivy@nairobi:~$ whoami
+ngatiah@nairobi:~$ whoami
   role: "Software Engineer — Backend Systems & Applied AI"
   location: "Nairobi, Kenya"
   currently:
