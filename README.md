@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/ivie-ngatiah-58a53a26b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://huggingface.co/iwamu/bert-data-analyst-matcher"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
   <a href="https://drive.google.com/drive/folders/1O5SPz5kuKlzuWV5OSWBgP1oTukf24ZIi?usp=sharing"><img src="https://img.shields.io/badge/Kaggle_Certs-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1OKlLB8-CLm_URo7-77QoNc3bXkeYLeUx/view?usp=drive_link"><img src="https://img.shields.io/badge/Datheon_Cert-A%2B_(9.7%2F10)-16A34A?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
   <a href="https://github.com/Ngatiah/resume/blob/main/IvyNgatia_resume%20(1).pdf"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
 </p>
 
