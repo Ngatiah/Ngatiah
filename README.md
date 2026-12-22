@@ -19,5 +19,5 @@ ngatiah@nairobi:~$ whoami
   currently:
     - "Architecting async FastAPI microservices & relational DB layers"
     - "Fine-tuning Transformer models (SBERT) & Computer Vision pipelines"
-    - "Shipping full-stack React + Django applications"
+    - "Shipping full-stack React + Django & FastAPI applications"
   recent_milestone: "Datheon Python + FastAPI Backend Audit — Grade A+ (9.7/10)"
